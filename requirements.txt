@@ -1,0 +1,12 @@
+
+Flask==3.0.3
+paho-mqtt==1.6.1
+obd>=0.7,<0.8
+gpsd-py3==0.3.0
+prometheus-client==0.20.0
+psutil==6.0.0
+gpiozero==2.0
+waitress==3.0.0
+PyYAML==6.0.2
+
+gpsdclient>=1.0.0

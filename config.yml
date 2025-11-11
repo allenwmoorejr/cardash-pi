@@ -1,0 +1,30 @@
+
+mqtt:
+  host: 192.168.50.20
+  port: 1883
+  username: ""
+  password: ""
+  topic_prefix: car/cardash-w0
+
+obd:
+  enabled: true
+  port: auto
+  fast: true
+
+gps:
+  enabled: true
+
+ignition:
+  enabled: true
+  gpio_pin: 17
+
+gpio:
+  reverse_pin: 22
+  light_pin: 27
+  fog_pin: 23
+
+ui:
+  bind_host: 0.0.0.0
+  bind_port: 8581
+  fullscreen: true
+  title: "CarDash"
